@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:2575FC,100:00C9FF&height=220&section=header&text=ShacallVibes&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Dev%20de%20IA%20%E2%80%A2%20React%20%26%20TypeScript&descAlignY=56&descSize=20&animation=fadeIn" alt="ShacallVibes" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:2575FC,100:00C9FF&height=220&section=header&text=ShacallVibes&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Dev%20de%20IA%20%7C%20React%20%26%20TypeScript&descAlignY=56&descSize=20&animation=fadeIn" alt="ShacallVibes" width="100%" />
 
 <a href="https://github.com/shacallreact">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=2575FC&center=true&vCenter=true&width=650&lines=Dev+de+IA+%F0%9F%A4%96;React+%2B+TypeScript+%2B+Node.js;Transformando+ideias+em+produto+%E2%9A%A1;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" alt="Typing SVG" />
@@ -65,17 +65,22 @@ const shacall = {
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=shacallreact&show_icons=true&include_all_commits=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=shacallreact&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" />
 <img height="165em" src="https://streak-stats.demolab.com?user=shacallreact&hide_border=true&theme=tokyonight" alt="Streak de contribuições" />
 
 </div>
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shacallreact&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Linguagens mais usadas" />
-<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shacallreact&theme=tokyonight&utcOffset=-3" alt="Horários mais produtivos" />
+<img width="420" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shacallreact&theme=tokyonight&utcOffset=-3" alt="Horários mais produtivos" />
 
 </div>
+
+<!--
+  💡 Quando tiver repositórios públicos, descomente o card de linguagens:
+
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shacallreact&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Linguagens mais usadas" />
+-->
 
 ---
 
@@ -83,7 +88,7 @@ const shacall = {
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/2575FC/shacallreact" alt="Gráfico de contribuições de shacallreact" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shacallreact&theme=tokyonight" alt="Gráfico de contribuições de shacallreact" width="100%" />
 
 </div>
 
