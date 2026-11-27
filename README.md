@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:2575FC,100:00C9FF&height=220&section=header&text=ShacallVibes&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Dev%20de%20IA%20%7C%20React%20%26%20TypeScript&descAlignY=56&descSize=20&animation=fadeIn" alt="ShacallVibes" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:2575FC,100:00C9FF&height=220&section=header&text=ShacallVibes&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Dev%20de%20IA%20%7C%20React%20%2B%20TypeScript&descAlignY=56&descSize=20&animation=fadeIn" alt="ShacallVibes" width="100%" />
 
 <a href="https://github.com/shacallreact">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=2575FC&center=true&vCenter=true&width=650&lines=Dev+de+IA+%F0%9F%A4%96;React+%2B+TypeScript+%2B+Node.js;Transformando+ideias+em+produto+%E2%9A%A1;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" alt="Typing SVG" />
